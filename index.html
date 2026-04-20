@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Umroh bersama orang tua dengan pembimbing berpengalaman, hotel dekat Masjidil Haram, dan pendampingan penuh. Musafar Tour & Travel — amanah sejak niat hingga pulang.">
+<meta name="theme-color" content="#CC002D">
+<title>Musafar — Ajak Orang Tua Umroh, Sebelum Terlambat</title>
+
+<!-- OG Tags -->
+<meta property="og:title" content="Musafar — Umroh Tanpa Khawatir">
+<meta property="og:description" content="Pembimbing berpengalaman, hotel dekat Masjidil Haram, pendampingan penuh. Dipercaya 2.000+ jamaah.">
+<meta property="og:type" content="website">
+
+<!-- Google Tag (placeholder — replace with your IDs) -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-XXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+  gtag('config', 'AW-XXXXXXXXX');
+</script> -->
+
+<!-- Meta Pixel (optional) -->
+<!-- <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('track', 'PageView');
+</script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ============= DESIGN TOKENS — MUSAFAR BRAND ============= */
+:root {
+  --red: #CC002D;
+  --red-dark: #A10024;
+  --gold: #FFB100;
+  --gold-dark: #E09900;
+  --ink: #262626;
+  --ink-soft: #4A4A4A;
+  --gray: #989999;
+  --gray-light: #D4D4D4;
+  --bg: #F2F3F3;
+  --bg-alt: #E8E9E9;
+  --white: #FFFFFF;
+  --success: #25D366;
+
+  --max-w: 1280px;
+  --radius: 2px;
+
+  --shadow-sm: 0 2px 12px rgba(38, 38, 38, 0.06);
+  --shadow-md: 0 12px 32px rgba(38, 38, 38, 0.12);
+  --shadow-lg: 0 24px 60px rgba(38, 38, 38, 0.18);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Onest', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 16px;
+  font-weight: 400;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+
+p { color: var(--ink-soft); line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ============= UTILITY ============= */
+.red { color: var(--red); }
+.gold { color: var(--gold); }
+
+/* ============= TOP TRUST BAR ============= */
+.trust-bar {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 12px 24px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: 0.01em;
+  overflow: hidden;
+}
+.trust-bar-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.trust-bar b { color: var(--gold); font-weight: 600; }
+.trust-bar .sep { width: 4px; height: 4px; border-radius: 50%; background: var(--gray); }
+
+/* ============= NAV ============= */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(242, 243, 243, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--gray-light);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+.logo {
+  background: var(--red);
+  color: var(--white);
+  padding: 10px 14px 8px;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.logo small {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--white);
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--red); }
+
+/* ============= HERO ============= */
+.hero {
+  padding: 48px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  padding: 8px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+.hero-eyebrow::before {
+  content: '';
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--red);
+  animation: pulse 1.8s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.4); }
+}
+
+.hero h1 {
+  font-size: clamp(44px, 6.5vw, 84px);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  margin-bottom: 28px;
+}
+.hero h1 .highlight {
+  color: var(--red);
+  position: relative;
+  display: inline-block;
+}
+.hero h1 .highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 0.05em;
+  left: 0;
+  right: 0;
+  height: 0.12em;
+  background: var(--gold);
+  z-index: -1;
+  opacity: 0.4;
+}
+
+.hero-sub {
+  font-size: 19px;
+  color: var(--ink-soft);
+  max-width: 540px;
+  margin-bottom: 40px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--red);
+  color: var(--white);
+  padding: 18px 28px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: var(--radius);
+  transition: all 0.2s;
+  box-shadow: 0 8px 24px rgba(204, 0, 45, 0.25);
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: -0.01em;
+}
+.btn-primary:hover {
+  background: var(--red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(204, 0, 45, 0.35);
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: var(--ink);
+  padding: 18px 28px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: var(--radius);
+  border: 2px solid var(--ink);
+  transition: all 0.2s;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: -0.01em;
+}
+.btn-secondary:hover { background: var(--ink); color: var(--white); }
+
+.hero-meta {
+  display: flex;
+  gap: 40px;
+  padding-top: 28px;
+  border-top: 2px solid var(--ink);
+  flex-wrap: wrap;
+}
+.hero-meta-item strong {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  display: block;
+  line-height: 1;
+}
+.hero-meta-item span {
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: block;
+  margin-top: 6px;
+}
+
+/* Hero Visual */
+.hero-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background: var(--ink);
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius);
+}
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(38, 38, 38, 0.4) 100%);
+  z-index: 1;
+}
+.hero-badge {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  right: 24px;
+  background: var(--white);
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  z-index: 2;
+  border-radius: var(--radius);
+}
+.hero-badge-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--red);
+  flex-shrink: 0;
+  animation: pulse 1.8s infinite;
+}
+.hero-badge-text { font-size: 13px; line-height: 1.35; }
+.hero-badge-text strong { color: var(--ink); font-weight: 700; display: block; }
+.hero-badge-text span { color: var(--gray); }
+
+.hero-visual-tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: var(--red);
+  color: var(--white);
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  z-index: 2;
+  border-radius: var(--radius);
+}
+
+/* ============= SECTION BASE ============= */
+section { padding: 120px 0; position: relative; }
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.section-label::before {
+  content: '';
+  width: 24px;
+  height: 2px;
+  background: var(--red);
+}
+.section-title {
+  font-size: clamp(36px, 5vw, 64px);
+  max-width: 880px;
+  margin-bottom: 24px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.section-sub {
+  font-size: 19px;
+  color: var(--ink-soft);
+  max-width: 640px;
+  margin-bottom: 64px;
+  line-height: 1.55;
+}
+
+/* ============= PROBLEM / AGITATION ============= */
+.problem {
+  background: var(--ink);
+  color: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+.problem::before {
+  content: '';
+  position: absolute;
+  top: -150px; right: -150px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(204, 0, 45, 0.25), transparent 65%);
+}
+.problem::after {
+  content: '';
+  position: absolute;
+  bottom: -150px; left: -150px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255, 177, 0, 0.1), transparent 65%);
+}
+.problem-inner {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.problem .section-label { color: var(--gold); }
+.problem .section-label::before { background: var(--gold); }
+.problem h2 {
+  color: var(--bg);
+  font-size: clamp(36px, 5.5vw, 68px);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 40px;
+  letter-spacing: -0.045em;
+}
+.problem h2 .highlight { color: var(--gold); }
+.problem p {
+  color: rgba(242, 243, 243, 0.85);
+  font-size: 19px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  max-width: 720px;
+}
+.problem p strong { color: var(--gold); font-weight: 600; }
+.problem-quote {
+  margin-top: 56px;
+  padding: 40px 0 40px 32px;
+  border-left: 3px solid var(--red);
+  max-width: 680px;
+}
+.problem-quote .quote-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--bg);
+  line-height: 1.4;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+.problem-quote .quote-source {
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ============= USPs / WHY MUSAFAR ============= */
+.why { background: var(--bg); }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--gray-light);
+  border: 1px solid var(--gray-light);
+}
+.why-card {
+  background: var(--white);
+  padding: 48px 36px;
+  transition: background 0.3s;
+  position: relative;
+}
+.why-card:hover { background: var(--bg-alt); }
+.why-num {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray);
+  letter-spacing: 0.12em;
+  display: block;
+  margin-bottom: 28px;
+}
+.why-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--red);
+  color: var(--white);
+  margin-bottom: 24px;
+  border-radius: var(--radius);
+}
+.why-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.why-card p { font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
+
+/* ============= SOCIAL PROOF ============= */
+.proof {
+  background: var(--white);
+  position: relative;
+}
+
+.proof-numbers {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-bottom: 100px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  padding: 48px 0;
+}
+.proof-num {
+  text-align: left;
+  padding: 0 24px;
+  border-right: 1px solid var(--gray-light);
+}
+.proof-num:last-child { border-right: none; }
+.proof-num strong {
+  font-size: clamp(44px, 5vw, 72px);
+  font-weight: 800;
+  color: var(--ink);
+  display: block;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+.proof-num strong em {
+  color: var(--red);
+  font-style: normal;
+}
+.proof-num span {
+  font-size: 13px;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 14px;
+  display: block;
+  line-height: 1.4;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.testimonial {
+  background: var(--bg);
+  padding: 36px;
+  border-radius: var(--radius);
+  position: relative;
+  border-top: 3px solid var(--red);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.testimonial:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+.testimonial-stars {
+  color: var(--gold);
+  margin-bottom: 20px;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+.testimonial-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+.testimonial-text strong {
+  background: linear-gradient(180deg, transparent 60%, rgba(255, 177, 0, 0.4) 60%);
+  font-weight: 500;
+}
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 24px;
+  border-top: 1px solid var(--gray-light);
+}
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+.testimonial-info strong {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 700;
+}
+.testimonial-info span {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+/* ============= OFFER / PAKET ============= */
+.offer {
+  background: var(--ink);
+  color: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+.offer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, var(--red) 0%, var(--red) 50%, var(--gold) 50%, var(--gold) 100%);
+}
+.offer-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+.offer .section-label { color: var(--gold); }
+.offer .section-label::before { background: var(--gold); }
+.offer .section-title { color: var(--bg); margin-left: auto; margin-right: auto; }
+
+.offer-card {
+  max-width: 960px;
+  margin: 0 auto;
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+}
+.offer-content { padding: 56px; }
+.offer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+.offer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--red);
+  color: var(--white);
+  padding: 8px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  border-radius: var(--radius);
+  text-transform: uppercase;
+}
+.offer-card h3 {
+  font-size: clamp(36px, 4.5vw, 52px);
+  margin-bottom: 12px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.offer-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  background: var(--bg-alt);
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  border-left: 3px solid var(--red);
+}
+.offer-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+.offer-price-main-wrap { display: flex; flex-direction: column; }
+.offer-price-label {
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+.offer-price-main {
+  font-size: clamp(44px, 5vw, 64px);
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+.offer-price-main .rp { color: var(--red); font-size: 0.6em; margin-right: 8px; }
+.offer-price-note {
+  text-align: right;
+  font-size: 14px;
+  color: var(--ink-soft);
+  max-width: 220px;
+  line-height: 1.5;
+}
+.offer-price-note strong { color: var(--red); }
+
+.offer-includes-title {
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 20px;
+}
+.offer-includes {
+  list-style: none;
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.offer-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.offer-includes li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--red);
+}
+.offer-cta {
+  width: 100%;
+  justify-content: center;
+  font-size: 17px;
+  padding: 20px 28px;
+}
+.offer-urgency {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 20px;
+  background: rgba(255, 177, 0, 0.15);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* ============= HOW IT WORKS ============= */
+.how { background: var(--bg); }
+.how-inner { text-align: left; }
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+}
+.how-step {
+  position: relative;
+  padding-top: 32px;
+  border-top: 2px solid var(--ink);
+}
+.how-num {
+  font-size: 64px;
+  font-weight: 800;
+  color: var(--red);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  margin-bottom: 16px;
+  display: block;
+}
+.how-step h4 { font-size: 22px; margin-bottom: 10px; font-weight: 700; letter-spacing: -0.02em; }
+.how-step p { font-size: 15px; color: var(--ink-soft); line-height: 1.55; }
+
+/* ============= FAQ ============= */
+.faq { background: var(--white); }
+.faq-grid { max-width: 820px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid var(--gray-light);
+  padding: 28px 0;
+  cursor: pointer;
+}
+.faq-item:first-child { border-top: 1px solid var(--gray-light); }
+.faq-item summary {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '';
+  width: 28px;
+  height: 28px;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: transform 0.3s, background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'><line x1='12' y1='5' x2='12' y2='19'/><line x1='5' y1='12' x2='19' y2='12'/></svg>");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 12px;
+}
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+  background-color: var(--red);
+}
+.faq-item p {
+  margin-top: 16px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  font-size: 16px;
+  max-width: 720px;
+}
+
+/* ============= FINAL CTA ============= */
+.final-cta {
+  background: var(--red);
+  color: var(--white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.final-cta::before {
+  content: '';
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255, 177, 0, 0.3), transparent 65%);
+}
+.final-cta::after {
+  content: '';
+  position: absolute;
+  bottom: -200px; left: -200px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(38, 38, 38, 0.3), transparent 65%);
+}
+.final-cta-inner { position: relative; max-width: 820px; margin: 0 auto; }
+.final-cta h2 {
+  color: var(--white);
+  font-size: clamp(40px, 5.5vw, 72px);
+  margin-bottom: 24px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+.final-cta h2 .highlight { color: var(--gold); }
+.final-cta p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 19px;
+  margin-bottom: 40px;
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.final-cta .btn-primary {
+  background: var(--white);
+  color: var(--red);
+  font-size: 18px;
+  padding: 22px 40px;
+  box-shadow: 0 12px 32px rgba(38, 38, 38, 0.25);
+}
+.final-cta .btn-primary:hover {
+  background: var(--gold);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+.final-cta-note {
+  margin-top: 28px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ============= FOOTER ============= */
+.footer {
+  background: var(--ink);
+  color: var(--gray);
+  padding: 64px 0 32px;
+  font-size: 14px;
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 64px;
+  margin-bottom: 48px;
+}
+.footer-brand .logo { margin-bottom: 20px; }
+.footer-brand p { color: var(--gray); max-width: 360px; line-height: 1.65; font-size: 14px; }
+.footer h5 {
+  color: var(--bg);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 20px;
+}
+.footer ul { list-style: none; }
+.footer ul li { margin-bottom: 12px; line-height: 1.5; }
+.footer ul li strong { color: var(--bg); font-weight: 500; }
+.footer-bottom {
+  padding-top: 28px;
+  border-top: 1px solid rgba(152, 153, 153, 0.2);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: rgba(152, 153, 153, 0.7);
+}
+
+/* ============= FLOATING WHATSAPP ============= */
+.wa-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--success);
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  z-index: 40;
+  transition: transform 0.2s;
+  animation: float-in 0.5s ease-out 1s both;
+}
+.wa-float:hover { transform: scale(1.1); }
+@keyframes float-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============= MOBILE ============= */
+@media (max-width: 960px) {
+  .container { padding: 0 20px; }
+  section { padding: 72px 0; }
+  .hero { padding: 32px 0 56px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-visual { aspect-ratio: 4/5; max-width: 520px; margin: 0 auto; }
+  .hero h1 { font-size: clamp(40px, 9vw, 56px); }
+  .why-grid { grid-template-columns: 1fr; }
+  .proof-numbers { grid-template-columns: repeat(2, 1fr); gap: 0; padding: 32px 0; }
+  .proof-num { padding: 24px 16px; border-right: none !important; border-bottom: 1px solid var(--gray-light); }
+  .proof-num:nth-child(1), .proof-num:nth-child(2) { border-right: 1px solid var(--gray-light) !important; }
+  .proof-num:nth-child(2) { border-right: none !important; }
+  .proof-num:nth-child(3), .proof-num:nth-child(4) { border-bottom: none; }
+  .testimonials { grid-template-columns: 1fr; }
+  .how-steps { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .offer-includes { grid-template-columns: 1fr; }
+  .offer-content { padding: 36px 24px; }
+  .offer-price-row { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .offer-price-note { text-align: left; max-width: 100%; }
+  .footer-inner { grid-template-columns: 1fr; gap: 40px; }
+  .nav-cta span { display: none; }
+  .nav-cta { padding: 10px 14px; }
+  .hero-meta { gap: 24px; }
+  .hero-meta-item strong { font-size: 26px; }
+}
+
+@media (max-width: 480px) {
+  .hero-ctas { flex-direction: column; }
+  .hero-ctas .btn-primary, .hero-ctas .btn-secondary { width: 100%; justify-content: center; }
+  .trust-bar { font-size: 12px; }
+  .trust-bar-inner { gap: 12px; }
+  .trust-bar .sep { display: none; }
+  .section-title { font-size: clamp(32px, 8vw, 42px); }
+}
+</style>
+</head>
+<body>
+
+<!-- =================== TRUST BAR =================== -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <span><b>✦ SISKOPATUH</b> 17102200953750002</span>
+    <span class="sep"></span>
+    <span>Berizin Kemenag RI</span>
+    <span class="sep"></span>
+    <span>4 Tahun Amanah • 2.000+ Jamaah</span>
+  </div>
+</div>
+
+<!-- =================== NAV =================== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      musafar
+      <small>tour &amp; travel</small>
+    </a>
+    <a href="https://wa.me/6281917403797?text=Halo%20Musafar%2C%20saya%20tertarik%20konsultasi%20paket%20umroh%202026" target="_blank" onclick="trackClick('nav_cta')" class="nav-cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Konsultasi Gratis</span>
+    </a>
+  </div>
+</nav>
+
+<!-- =================== HERO =================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow">Keberangkatan 21 Juni 2026 — Seat Masih Tersedia</div>
+        <h1>Ajak orang tua umroh, <span class="highlight">sebelum terlambat.</span></h1>
+        <p class="hero-sub">Musafar dampingi Anda &amp; keluarga sejak niat hingga pulang — dengan ustadz pembimbing berpengalaman, hotel dekat Masjidil Haram &amp; Nabawi, dan pelayanan yang tidak terburu-buru.</p>
+
+        <div class="hero-ctas">
+          <a href="https://wa.me/6281917403797?text=Halo%20Musafar%2C%20saya%20mau%20konsultasi%20paket%20umroh%2021%20Juni%202026" target="_blank" onclick="trackClick('hero_cta_primary')" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Konsultasi via WhatsApp
+          </a>
+          <a href="#paket" onclick="trackClick('hero_cta_secondary')" class="btn-secondary">Lihat Paket 2026</a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <strong>2.000+</strong>
+            <span>Jamaah Sukses<br>Diberangkatkan</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>4 tahun</strong>
+            <span>Pengalaman<br>Amanah</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>★ 4.9</strong>
+            <span>Rating Alumni<br>Google Review</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <span class="hero-visual-tag">Alumni Musafar</span>
+        <img src="./hero.jpg" alt="Jamaah Musafar di depan Ka'bah Masjidil Haram" loading="eager">
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          <div class="hero-badge-text">
+            <strong>47 jamaah mendaftar bulan ini</strong>
+            <span>Kuota keberangkatan 21 Juni terbatas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PROBLEM / AGITATION =================== -->
+<section class="problem">
+  <div class="container">
+    <div class="problem-inner">
+      <span class="section-label">Mengapa Sekarang</span>
+      <h2>Orang tua tak selamanya muda. <span class="highlight">Waktu tidak menunggu.</span></h2>
+      <p>Setiap tahun berlalu, kondisi fisik mereka makin menurun. Tabungan terkumpul sedikit demi sedikit, tapi kekhawatiran Anda makin menumpuk: <strong>"Keburu tidak ya, Bu &amp; Bapak bisa saya ajak umroh?"</strong></p>
+      <p>Anda ingin memberikan pengalaman paling bermakna sebelum semuanya terlambat — bukan sekadar wisata, tapi perjalanan spiritual yang nyaman, penuh doa, dan berkesan seumur hidup.</p>
+      <div class="problem-quote">
+        <p class="quote-text">"Dan Tuhanmu telah memerintahkan supaya kamu jangan menyembah selain Dia dan hendaklah kamu berbuat baik pada ibu bapakmu dengan sebaik-baiknya."</p>
+        <span class="quote-source">— QS. Al-Isra: 23</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== WHY MUSAFAR =================== -->
+<section class="why">
+  <div class="container">
+    <span class="section-label">Mengapa Musafar</span>
+    <h2 class="section-title">Bukan umroh biasa — <span class="red">umroh yang Anda tenang menitipkan orang tua.</span></h2>
+    <p class="section-sub">Kami tahu mengajak orang tua umroh bukan urusan sepele. Di sinilah Musafar berbeda dari travel lainnya.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="why-num">/ 01</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Ustadz Pembimbing Berpengalaman</h3>
+        <p>Muthawwif dan ustadz pembimbing yang paham alur ibadah sesuai Sunnah, sabar menemani jamaah usia lanjut, dan memberikan kajian sirah di setiap city tour.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-num">/ 02</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Hotel Strategis Dekat Masjidil Haram</h3>
+        <p>Orang tua tidak perlu berjalan jauh untuk sholat berjamaah. Hotel pilihan kami membuat ibadah lebih khusyuk dan waktu istirahat lebih cukup.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-num">/ 03</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.66V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5.34"/><polygon points="18 2 22 6 12 16 8 16 8 12 18 2"/></svg>
+        </div>
+        <h3>Manasik Lebih Intensif &amp; Privat</h3>
+        <p>Manasik 2x sebelum berangkat, bisa dilakukan lebih private di kantor sehingga setiap jamaah — termasuk orang tua — benar-benar siap menjalankan ibadah.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-num">/ 04</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Cocok untuk Keluarga &amp; Anak</h3>
+        <p>Tidak hanya dewasa — kami melayani keluarga lengkap dengan anak-anak. Menu makan Indonesia, free kid bag, welcome snack, dan seragam ihram lengkap.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-num">/ 05</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 15s1.5 2 5 2 5-2 5-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3>Dokumentasi Perjalanan Lengkap</h3>
+        <p>Tim dokumentasi merekam momen-momen berharga Anda dan keluarga — hadiah yang tidak ternilai untuk dikenang seumur hidup.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-num">/ 06</span>
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <h3>Transparan Tanpa Biaya Tersembunyi</h3>
+        <p>Rincian biaya jelas dari awal. Tidak ada biaya tambahan mendadak di Tanah Suci — yang tertulis di paket itulah yang Anda bayar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== SOCIAL PROOF =================== -->
+<section class="proof">
+  <div class="container">
+    <span class="section-label">Dipercaya 2.000+ Jamaah</span>
+    <h2 class="section-title">Cerita alumni yang sudah <span class="red">pulang membawa ketenangan.</span></h2>
+
+    <div class="proof-numbers">
+      <div class="proof-num">
+        <strong>2.000<em>+</em></strong>
+        <span>Jamaah Sukses<br>Diberangkatkan</span>
+      </div>
+      <div class="proof-num">
+        <strong>4<em> th</em></strong>
+        <span>Pengalaman Amanah<br>Sejak Berdiri</span>
+      </div>
+      <div class="proof-num">
+        <strong>★ 4.9</strong>
+        <span>Rating Alumni<br>di Google Review</span>
+      </div>
+      <div class="proof-num">
+        <strong>98<em>%</em></strong>
+        <span>Merekomendasikan<br>ke Keluarga</span>
+      </div>
+    </div>
+
+    <div class="testimonials">
+      <div class="testimonial">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Alhamdulillah bisa berkesempatan umroh sekeluarga berlima (3 dewasa &amp; 2 anak) bersama Musafar. Pelayanannya baik, dari <strong>manasik yang lebih private di kantor sampai pelaksanaannya yang hampir tidak ada cobaan yang berarti buat kami.</strong> Semoga Musafar tetap amanah dan bisa meningkatkan kualitas pelayanan di masa yang akan datang. Amiin 🤲</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div class="testimonial-info">
+            <strong>Arif Nur Rokhman</strong>
+            <span>Alumni Umroh Keluarga</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Saya umroh keluarga ber-4, dengan anak saya yang berusia 9 thn. <strong>The Best Travel Umroh yang pernah saya ikut.</strong> Good arrangements, good hotel, good transport, good services, good mutawwif, good food. Overall sangat baik dan memuaskan. "Total Solutions Travel Umroh Ever". Special thanks to Pak Agus, Pak Salim, Pak Mu'alim.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">F</div>
+          <div class="testimonial-info">
+            <strong>Faiz Sakim</strong>
+            <span>Alumni Umroh Keluarga</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Bismillah, Alhamdulillah terfasilitasi dengan baik oleh Musafar. <strong>Ustadz-ustadznya sangat mumpuni, pemilihan hotel, handling, admin, semua manajemennya terbaik!</strong> Diberikan ilmu sirah di setiap city tour, manasik sesuai Sunnah. Perjalanan yang sangat berkesan. Jazakumullah ust Muhaimin dan ust Munib. ✨</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div class="testimonial-info">
+            <strong>Siti Rachmawati</strong>
+            <span>Alumni Umroh Musafar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== OFFER / PAKET =================== -->
+<section class="offer" id="paket">
+  <div class="container">
+    <div class="offer-header">
+      <span class="section-label">Paket Unggulan 2026</span>
+      <h2 class="section-title">Satu paket. <span class="gold">Semua sudah dipikirkan.</span></h2>
+    </div>
+
+    <div class="offer-card">
+      <div class="offer-content">
+        <div class="offer-top">
+          <span class="offer-badge">✦ Paling Diminati</span>
+        </div>
+
+        <h3>Umroh Musafar</h3>
+        <div class="offer-date">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Keberangkatan: <strong style="color: var(--red); margin-left: 4px;">21 Juni 2026</strong>
+        </div>
+
+        <div class="offer-price-row">
+          <div class="offer-price-main-wrap">
+            <span class="offer-price-label">Harga Paket</span>
+            <div class="offer-price-main"><span class="rp">Rp</span>28.900.000</div>
+          </div>
+          <div class="offer-price-note">
+            <strong>DP ringan untuk kunci seat.</strong><br>
+            Cicilan tersedia, tanya tim kami untuk detailnya.
+          </div>
+        </div>
+
+        <div class="offer-includes-title">Yang Anda Dapatkan</div>
+        <ul class="offer-includes">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Tiket pesawat PP internasional</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Hotel strategis dekat Masjidil Haram</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Hotel strategis dekat Masjid Nabawi</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Visa umroh + asuransi perjalanan</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Makan 3x sehari menu Indonesia</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Ustadz pembimbing mumpuni</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Ziarah + city tour sesuai sirah</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Perlengkapan umroh lengkap</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Manasik intensif 2x (lebih private)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Dokumentasi foto &amp; video perjalanan</li>
+        </ul>
+
+        <a href="https://wa.me/6281917403797?text=Halo%20Musafar%2C%20saya%20ingin%20konsultasi%20paket%20Umroh%2021%20Juni%202026" target="_blank" onclick="trackClick('offer_cta')" class="btn-primary offer-cta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Amankan Seat Anda — Chat WhatsApp
+        </a>
+        <div class="offer-urgency">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Kuota terbatas — setiap keberangkatan diisi first-come first-served
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== HOW IT WORKS =================== -->
+<section class="how">
+  <div class="container">
+    <div class="how-inner">
+      <span class="section-label">Langkah Mudah</span>
+      <h2 class="section-title">Dari niat sampai <span class="red">pulang membawa berkah.</span></h2>
+    </div>
+
+    <div class="how-steps">
+      <div class="how-step">
+        <span class="how-num">01</span>
+        <h4>Konsultasi</h4>
+        <p>Chat tim kami via WhatsApp. Diskusikan paket, jadwal, dan kebutuhan keluarga secara gratis tanpa komitmen.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">02</span>
+        <h4>DP &amp; Daftar</h4>
+        <p>Kunci seat dengan DP. Dokumen dipandu lengkap — paspor, vaksin meningitis, dst.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">03</span>
+        <h4>Manasik</h4>
+        <p>Ikuti manasik 2x bersama ustadz pembimbing agar siap lahir &amp; batin sebelum berangkat.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">04</span>
+        <h4>Berangkat</h4>
+        <p>Dampingi orang tua menuju Baitullah dengan tenang, khusyuk, dan penuh bimbingan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FAQ =================== -->
+<section class="faq">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 56px;">
+      <span class="section-label">Pertanyaan Umum</span>
+      <h2 class="section-title" style="margin-left: auto; margin-right: auto;">Wajar ragu. <span class="red">Berikut jawabannya.</span></h2>
+    </div>
+
+    <div class="faq-grid">
+      <details class="faq-item">
+        <summary>Bagaimana saya tahu Musafar amanah dan tidak bermasalah?</summary>
+        <p>Musafar terdaftar resmi di SISKOPATUH Kementerian Agama RI dengan nomor <strong>17102200953750002</strong>. Izin operasional dapat diverifikasi langsung di situs Kemenag. Kami juga sudah 4 tahun melayani dengan 2.000+ jamaah yang dapat dihubungi — lihat review Google kami dengan rating 4.9.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Apakah cocok untuk orang tua usia lanjut atau keluarga dengan anak kecil?</summary>
+        <p>Sangat cocok — ini justru spesialisasi kami. Banyak jamaah kami yang berangkat sekeluarga lintas generasi (lihat testimoni Pak Arif dengan 3 dewasa &amp; 2 anak, atau Pak Faiz dengan anak 9 tahun). Pembimbing kami sudah terbiasa melayani jamaah lansia dan keluarga dengan anak kecil. Saat konsultasi, ceritakan kondisi keluarga Anda — kami akan rekomendasikan penanganan paling tepat.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Bisakah cicilan? Berapa DP untuk mengunci seat?</summary>
+        <p>Bisa. Kami menyediakan skema DP dan cicilan untuk memudahkan Anda mengamankan seat. Rincian DP, skema cicilan, dan syaratnya akan kami bahas lengkap saat konsultasi WhatsApp agar sesuai dengan kondisi keuangan keluarga Anda.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Apa yang membedakan Musafar dengan travel umroh lain?</summary>
+        <p>Tiga hal utama: (1) Ustadz pembimbing mumpuni yang memberi kajian sirah di setiap city tour, manasik sesuai Sunnah, dan sabar melayani lansia. (2) Hotel selalu strategis dekat Masjidil Haram &amp; Nabawi sehingga ibadah lebih fokus. (3) Manasik lebih privat dan intensif — jamaah benar-benar siap sebelum berangkat. Bukan kebetulan alumni kami konsisten bilang "sangat berkesan" dan "total solutions".</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Bagaimana kalau jadwal 21 Juni tidak cocok dengan agenda saya?</summary>
+        <p>Kami punya jadwal keberangkatan beragam sepanjang 2026. Saat konsultasi, akan kami cek jadwal yang pas dengan agenda keluarga Anda. Untuk grup keluarga besar (10+ orang), kami juga bisa mengatur keberangkatan private dengan tanggal khusus.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Kalau saya batal mendaftar, apakah DP hangus?</summary>
+        <p>Kebijakan pembatalan transparan dan sesuai regulasi Kemenag. Saat konsultasi, tim kami akan menjelaskan detail ketentuan — termasuk kemungkinan reschedule ke keberangkatan lain. Kami tidak ingin ada yang merasa dirugikan.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FINAL CTA =================== -->
+<section class="final-cta" id="konsultasi">
+  <div class="container">
+    <div class="final-cta-inner">
+      <h2>Jangan tunggu menyesal. <span class="highlight">Ajak orang tua sekarang.</span></h2>
+      <p>Konsultasi gratis, tanpa komitmen. Tim kami siap bantu cek jadwal 21 Juni 2026, hitung biaya, dan susun rencana perjalanan ideal untuk keluarga Anda.</p>
+      <a href="https://wa.me/6281917403797?text=Halo%20Musafar%2C%20saya%20mau%20konsultasi%20paket%20Umroh%2021%20Juni%202026" target="_blank" onclick="trackClick('final_cta')" class="btn-primary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat WhatsApp Sekarang
+      </a>
+      <p class="final-cta-note">Respon tim ±5 menit • Jam operasional 08.00 – 21.00 WIB</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          musafar
+          <small>tour &amp; travel</small>
+        </div>
+        <p>Premium umroh travel untuk keluarga Indonesia. Amanah melayani sejak niat, perjalanan, hingga pulang membawa keberkahan.</p>
+      </div>
+      <div>
+        <h5>Kontak</h5>
+        <ul>
+          <li>WhatsApp<br><strong>+62 819-1740-3797</strong></li>
+          <li>Jam<br><strong>08.00 – 21.00 WIB</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li>SISKOPATUH<br><strong>17102200953750002</strong></li>
+          <li>Berizin resmi<br><strong>Kementerian Agama RI</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Musafar Tour &amp; Travel. All rights reserved.</span>
+      <span>Kebijakan Privasi • Syarat &amp; Ketentuan</span>
+    </div>
+  </div>
+</footer>
+
+<!-- =================== FLOATING WHATSAPP =================== -->
+<a href="https://wa.me/6281917403797?text=Halo%20Musafar%2C%20saya%20tertarik%20konsultasi%20paket%20umroh%202026" target="_blank" onclick="trackClick('wa_float')" class="wa-float" aria-label="Chat WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+function trackClick(label) {
+  // Google Ads conversion
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-XXXXXXXXX/YYYYYYYY',
+      'event_category': 'cta_click',
+      'event_label': label
+    });
+    gtag('event', 'click_cta', { 'cta_location': label });
+  }
+  if (typeof fbq !== 'undefined') {
+    fbq('track', 'Lead', { content_name: label });
+  }
+  console.log('CTA clicked:', label);
+}
+
+// Subtle hover interactions only — content shows immediately on load
+// (LP best practice: no scroll-triggered reveals that delay content visibility)
+</script>
+
+</body>
+</html>
